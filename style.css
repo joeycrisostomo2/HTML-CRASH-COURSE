@@ -1,0 +1,13 @@
+h1 {
+    animation: pointdown 1000ms infinite alternate-reverse;
+}
+
+@keyframes pointdown {
+    0% {
+        transform: translatey(0);
+    }
+    100% {
+        transform: translatey(500px);
+    }
+
+}
